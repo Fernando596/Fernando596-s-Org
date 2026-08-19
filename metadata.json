@@ -1,0 +1,6 @@
+{
+  "name": "Bíblia Interativa IA",
+  "description": "Plataforma digital de estudo bíblico com inteligência artificial, exegese, contexto histórico e judaico, mapas, personagens, cronologia, tabernáculo, templo, quiz e anotações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

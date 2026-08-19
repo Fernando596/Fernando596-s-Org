@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Cinzel', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-verse: 'Newsreader', serif;
+    --color-gold: #C5A059;
+    --color-gold-light: #E5C378;
+    --color-gold-dark: #9B7B38;
+    --bg-canvas: #0A0F1E;
+    --bg-sidebar: #050812;
+    --bg-card: #0F172A;
+    --bg-card-hover: #172033;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+  }
+
+  body {
+    background-color: #0A0F1E;
+    color: #F1F5F9;
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-cinzel {
+    font-family: var(--font-heading);
+  }
+
+  .font-scripture {
+    font-family: var(--font-verse);
+  }
+}
+
+/* Custom Gold Gradient text and backgrounds */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F9E7BA 0%, #C5A059 50%, #9B7B38 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #C5A059 60%, #A68434 100%);
+}
+
+.border-gold-subtle {
+  border-color: rgba(197, 160, 89, 0.25);
+}
+
+.shadow-gold-glow {
+  box-shadow: 0 0 20px -5px rgba(197, 160, 89, 0.25);
+}
+
+/* Refined Dark Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080C17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
